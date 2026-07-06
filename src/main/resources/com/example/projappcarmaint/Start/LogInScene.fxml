@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projappcarmaint.LogInSceneController">
+    <children>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#90cdff" height="86.0" stroke="BLACK" strokeType="INSIDE" width="600.0" />
+        <Label blendMode="DARKEN" layoutX="28.0" layoutY="23.0" prefHeight="41.0" prefWidth="182.0" text="YourDrivingApp">
+            <font>
+                <Font size="23.0" />
+            </font>
+        </Label>
+        <ImageView fitHeight="51.0" fitWidth="54.0" layoutX="366.0" layoutY="13.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../Images/Profile.png" />
+            </image>
+        </ImageView>
+        <Label alignment="CENTER" layoutX="367.0" layoutY="64.0" prefHeight="19.0" prefWidth="46.0" text="Profile" textAlignment="CENTER">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+        <Label layoutX="429.0" layoutY="30.0" prefHeight="18.0" prefWidth="78.0" text="User Name: " />
+        <Button layoutX="398.0" layoutY="202.0" mnemonicParsing="false" onAction="#onLoginButtonClicked" prefHeight="41.0" prefWidth="128.0" text="LOGIN">
+            <font>
+                <Font size="22.0" />
+            </font></Button>
+      <TextField fx:id="EmailField" layoutX="45.0" layoutY="161.0" onAction="#onLoginButtonClicked" prefHeight="41.0" prefWidth="327.0" promptText="Email">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+      <PasswordField fx:id="passwordField" layoutX="45.0" layoutY="256.0" onAction="#onLoginButtonClicked" prefHeight="42.0" prefWidth="327.0" promptText="Password">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </PasswordField>
+      <Label layoutX="39.0" layoutY="385.0" prefHeight="41.0" prefWidth="327.0" text="Don't have an account?" textFill="#133aff">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="InfoField" layoutX="45.0" layoutY="335.0" prefHeight="42.0" prefWidth="400.0" textFill="RED">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="132.0" layoutY="426.0" onMouseClicked="#OnContGuestClicked" prefHeight="41.0" prefWidth="176.0" text="Continue as a Guest" textFill="#133aff">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="39.0" layoutY="426.0" onMouseClicked="#OnSignUpClicked" prefHeight="41.0" prefWidth="78.0" text="Sign up" textFill="#133aff">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="106.0" layoutY="434.0" prefHeight="25.0" prefWidth="26.0" text="OR">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <TextField fx:id="passwordTextField" layoutX="46.0" layoutY="257.0" onAction="#onLoginButtonClicked" prefHeight="42.0" prefWidth="327.0" promptText="Password">
+         <font>
+            <Font size="15.0" />
+         </font></TextField>
+      <CheckBox fx:id="showPasswordCheckBox" layoutX="46.0" layoutY="304.0" mnemonicParsing="false" onAction="#onShowPassword" text="Show Password" />
+      <Label fx:id="successLabel" layoutX="48.0" layoutY="107.0" prefHeight="25.0" prefWidth="344.0">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+    </children>
+</AnchorPane>

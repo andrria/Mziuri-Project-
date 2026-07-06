@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projappcarmaint.GuestFunctionSceneController">
+    <children>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#90cdff" height="86.0" stroke="BLACK" strokeType="INSIDE" width="600.0" />
+        <Label blendMode="DARKEN" layoutX="28.0" layoutY="23.0" prefHeight="41.0" prefWidth="182.0" text="YourDrivingApp">
+            <font>
+                <Font size="23.0" />
+            </font>
+        </Label>
+        <ImageView fitHeight="51.0" fitWidth="54.0" layoutX="366.0" layoutY="13.0" onMouseClicked="#onProfileClicked" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../Images/Profile.png" />
+            </image>
+        </ImageView>
+        <Label alignment="CENTER" layoutX="367.0" layoutY="64.0" prefHeight="19.0" prefWidth="46.0" text="Profile" textAlignment="CENTER">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+        <Label layoutX="429.0" layoutY="30.0" prefHeight="18.0" prefWidth="145.0" text="User Name: Guest">
+            <font>
+                <Font size="14.0" />
+            </font></Label>
+        <TableView fx:id="companyTableView" cache="true" fixedCellSize="68.25" layoutX="10.0" layoutY="102.0" prefHeight="298.0" prefWidth="580.0">
+            <columns>
+                <TableColumn fx:id="companyColumn" prefWidth="75.0" text="Gas Station" />
+                <TableColumn fx:id="superColumn" prefWidth="75.0" text="SUPER" />
+                <TableColumn fx:id="premiumColumn" prefWidth="75.0" text="PREMIUM" />
+                <TableColumn fx:id="regularColumn" prefWidth="75.0" text="REGULAR" />
+                <TableColumn fx:id="dieselColumn" prefWidth="75.0" text="DIESEL" />
+            </columns>
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+            </columnResizePolicy>
+        </TableView>
+      <Label layoutX="14.0" layoutY="425.0" text="To unlock all the features app offers: ">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="28.0" layoutY="448.0" onMouseClicked="#OnSignUpButtonClicked" text="SIGN UP" textFill="BLUE">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="112.0" layoutY="448.0" text="OR">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="152.0" layoutY="448.0" onMouseClicked="#onLoginButtonClicked" text="LOG IN" textFill="BLUE">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="infoLabel" layoutX="346.0" layoutY="426.0" prefHeight="22.0" prefWidth="227.0" textFill="#ff1e1e">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+    </children>
+</AnchorPane>

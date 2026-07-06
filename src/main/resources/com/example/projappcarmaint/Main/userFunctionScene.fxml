@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projappcarmaint.userFunctionSceneController">
+    <children>
+        <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#90cdff" height="86.0" stroke="BLACK" strokeType="INSIDE" width="600.0" />
+        <Label blendMode="DARKEN" layoutX="28.0" layoutY="23.0" prefHeight="41.0" prefWidth="182.0" text="YourDrivingApp">
+            <font>
+                <Font size="23.0" />
+            </font>
+        </Label>
+        <ImageView fitHeight="51.0" fitWidth="54.0" layoutX="366.0" layoutY="13.0" onMouseClicked="#onProfileIcon" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../Images/Profile.png" />
+            </image>
+        </ImageView>
+        <Label alignment="CENTER" layoutX="367.0" layoutY="64.0" prefHeight="19.0" prefWidth="46.0" text="Profile" textAlignment="CENTER">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+        <Label fx:id="nameLabel" layoutX="429.0" layoutY="30.0" prefHeight="18.0" prefWidth="145.0" text="User Name: ">
+            <font>
+                <Font size="14.0" />
+            </font></Label>
+        <Label fx:id="infoLabel" layoutX="373.0" layoutY="426.0" prefHeight="20.0" prefWidth="194.0" textFill="#ff4949">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </Label>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#bcd2e8" height="273.0" layoutX="28.0" layoutY="113.0" onMouseClicked="#onViewFuelPrices" stroke="BLACK" strokeType="INSIDE" width="236.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#bcd2e8" height="273.0" layoutX="324.0" layoutY="113.0" onMouseClicked="#onMaintenanceDetails" stroke="BLACK" strokeType="INSIDE" width="243.0" />
+      <Label layoutX="47.0" layoutY="127.0" onMouseClicked="#onViewFuelPrices" prefHeight="27.0" prefWidth="169.0" text="View fuel prices: " textFill="#001bb2">
+         <font>
+            <Font size="21.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="201.0" fitWidth="207.0" layoutX="46.0" layoutY="166.0" onMouseClicked="#onViewFuelPrices" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../Images/fuelLogos.png" />
+         </image>
+      </ImageView>
+      <ImageView blendMode="SRC_ATOP" fitHeight="85.0" fitWidth="144.0" layoutX="377.0" layoutY="400.0" onMouseClicked="#onAddCar" pickOnBounds="true">
+         <image>
+            <Image url="@../Images/Car.png" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" blendMode="MULTIPLY" fill="#d0e8ff" height="85.0" layoutX="378.0" layoutY="400.0" onMouseClicked="#onAddCar" stroke="BLACK" strokeType="INSIDE" width="143.0" />
+      <Label blendMode="DARKEN" layoutX="399.0" layoutY="400.0" onMouseClicked="#onAddCar" text="ADD CAR+">
+         <font>
+            <Font size="21.0" />
+         </font>
+      </Label>
+      <Label layoutX="329.0" layoutY="127.0" onMouseClicked="#onMaintenanceDetails" prefHeight="27.0" prefWidth="234.0" text="View maintenance details: " textFill="#001bb2">
+         <font>
+            <Font size="21.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="199.0" fitWidth="200.0" layoutX="346.0" layoutY="167.0" onMouseClicked="#onMaintenanceDetails" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../Images/maintenanceLogo.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="infoLabel" layoutX="27.0" layoutY="404.0" prefHeight="64.0" prefWidth="324.0">
+         <font>
+            <Font size="21.0" />
+         </font>
+      </Label>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" blendMode="OVERLAY" fill="DODGERBLUE" height="51.0" layoutX="21.0" layoutY="-52.0" stroke="BLACK" strokeType="INSIDE" width="168.0" />
+    </children>
+</AnchorPane>
