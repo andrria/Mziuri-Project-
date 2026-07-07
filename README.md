@@ -14,9 +14,9 @@ Nika - Nikoladze – nikolo1@gmail.com – paroli123
 Erekle - Erekleshvili – erekle2005@gmail.com – erekle2005      
 Andria - Kavtaradze – andria@gmail.com – password1        
 Gio - Modebuna – giorguna@gmail.com – password2   
-Nia - Niashvili – nia2k10nia@gmail.com – Nia2010      
+Nia - Niashvili – nia2k10nia@gmail.com – Niako2010      
 Luka - Japaridze – luka.japaridze@gmail.com – luka12348      
-Ana - Ananishvili – ana1ananishvili@gmail.com – ana2025     
+Ana - Ananishvili – ana1ananishvili@gmail.com – anan2025     
 Saba - Sabaia – sabagamer1@gmail.com – saba9876      
 Adminn - Adminadze – adminadze@gmail.com – admin999     
 
