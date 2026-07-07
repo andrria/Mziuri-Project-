@@ -8,6 +8,10 @@ import javafx.scene.control.TextField;
 
 import java.io.IOException;
 import java.net.URL;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
 import java.util.ResourceBundle;
 
 public class mileageSceneController implements Initializable {
@@ -37,7 +41,7 @@ public class mileageSceneController implements Initializable {
     private Label successLabel;
 
     @FXML
-    void onAddButton() {
+    void onAddButton() throws SQLException {
         String mileage = mileageField.getText().trim();
         if (mileage.isEmpty()) {
             successLabel.setText("");
@@ -58,8 +62,17 @@ public class mileageSceneController implements Initializable {
             return;
         }
         Utility.currentMileage = newMileage;
+        Connection connection = DriverManager.getConnection(Utility.url,
+                Utility.user, Utility.password);
+        PreparedStatement preparedStatement = connection.prepareStatement(
+                "update cars set current_mileage = ? where id = ?"
+        );
+        preparedStatement.setInt(1, newMileage);
+        preparedStatement.setInt(2, Utility.currentCarId);
+        preparedStatement.executeUpdate();
         errorLabel.setText("");
         successLabel.setText("Mileage updated successfully");
+        connection.close();
     }
     @FXML
     void onGoBackButton(ActionEvent event) throws IOException {

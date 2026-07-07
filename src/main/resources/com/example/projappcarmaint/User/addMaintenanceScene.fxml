@@ -81,12 +81,12 @@
             <Font size="19.0" />
          </font>
       </TextField>
-      <Label fx:id="errorLabel1" layoutX="315.0" layoutY="319.0" textFill="#ee4444">
+      <Label fx:id="errorLabel1" layoutX="315.0" layoutY="319.0" prefHeight="22.0" prefWidth="254.0" textFill="#ee4444">
          <font>
             <Font size="17.0" />
          </font>
       </Label>
-      <Label fx:id="errorLabel2" layoutX="315.0" layoutY="344.0" textFill="#ee4444">
+      <Label fx:id="errorLabel2" layoutX="315.0" layoutY="344.0" prefHeight="22.0" prefWidth="254.0" textFill="#ee4444">
          <font>
             <Font size="17.0" />
          </font>
@@ -96,9 +96,9 @@
             <Font size="24.0" />
          </font>
       </Button>
-      <Label fx:id="successLabel" layoutX="297.0" layoutY="352.0" prefHeight="27.0" prefWidth="0.0">
+      <Label fx:id="successLabel" layoutX="297.0" layoutY="352.0" prefHeight="27.0" prefWidth="296.0">
          <font>
-            <Font size="21.0" />
+            <Font size="19.0" />
          </font>
       </Label>
     </children>

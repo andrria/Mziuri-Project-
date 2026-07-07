@@ -37,8 +37,8 @@
                 <TableColumn fx:id="idColumn" prefWidth="54.0" text="ID" />
                 <TableColumn fx:id="firstNameColumn" prefWidth="111.0" text="First Name" />
                 <TableColumn fx:id="lastNameColumn" prefWidth="102.0" text="Last Name" />
-                <TableColumn fx:id="emailColumn" prefWidth="137.0" text="Email" />
-                <TableColumn fx:id="lastLoginColumn" prefWidth="171.0" text="Last Login" />
+                <TableColumn fx:id="emailColumn" prefWidth="151.0" text="Email" />
+                <TableColumn fx:id="lastLoginColumn" prefWidth="157.0" text="Last Login" />
             </columns>
         </TableView>
       <Button layoutX="391.0" layoutY="420.0" mnemonicParsing="false" onAction="#onDeleteButton" prefHeight="41.0" prefWidth="95.0" text="Delete">
@@ -56,12 +56,12 @@
             <Font size="20.0" />
          </font>
       </Button>
-      <Label fx:id="errorLabel" layoutX="290.0" layoutY="445.0" prefHeight="23.0" prefWidth="250.0" textFill="#e42929">
+      <Label fx:id="errorLabel" layoutX="290.0" layoutY="466.0" prefHeight="23.0" prefWidth="250.0" textFill="#e42929">
          <font>
             <Font size="17.0" />
          </font>
       </Label>
-      <Label fx:id="infoLabel" layoutX="290.0" layoutY="445.0" prefHeight="23.0" prefWidth="250.0">
+      <Label fx:id="infoLabel" layoutX="290.0" layoutY="466.0" prefHeight="23.0" prefWidth="250.0">
          <font>
             <Font size="17.0" />
          </font>

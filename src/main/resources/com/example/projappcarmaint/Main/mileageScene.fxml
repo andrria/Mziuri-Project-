@@ -71,12 +71,12 @@
                 <Font size="24.0" />
             </font>
         </Button>
-        <Label fx:id="successLabel" layoutX="39.0" layoutY="358.0" prefHeight="27.0" prefWidth="260.0">
+        <Label fx:id="successLabel" layoutX="39.0" layoutY="358.0" prefHeight="27.0" prefWidth="467.0">
             <font>
                 <Font size="19.0" />
             </font>
         </Label>
-      <Label fx:id="errorLabel" layoutX="39.0" layoutY="358.0" prefHeight="27.0" prefWidth="379.0" textFill="#ff2626">
+      <Label fx:id="errorLabel" layoutX="39.0" layoutY="358.0" prefHeight="27.0" prefWidth="467.0" textFill="#ff2626">
          <font>
             <Font size="19.0" />
          </font>

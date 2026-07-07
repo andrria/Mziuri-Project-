@@ -58,7 +58,7 @@
          </font>
       </TextField>
       <ComboBox fx:id="fuelTypeComboBox" layoutX="25.0" layoutY="215.0" prefHeight="35.0" prefWidth="255.0" promptText="Fuel type" />
-      <Label layoutX="310.0" layoutY="265.0" prefHeight="25.0" prefWidth="269.0" text="Please enter the mileage of last change:">
+      <Label layoutX="310.0" layoutY="265.0" prefHeight="25.0" prefWidth="289.0" text="Please enter the mileage of last change:">
          <font>
             <Font size="16.0" />
          </font>

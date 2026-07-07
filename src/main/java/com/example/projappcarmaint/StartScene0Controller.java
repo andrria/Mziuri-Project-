@@ -69,14 +69,6 @@ public class StartScene0Controller {
                     "next_change int not null," +
                     "foreign key(car_id) references cars(id) on delete cascade" +
                     ")");
-
-            statement.execute("create table if not exists mileage_history (" +
-                    "id int primary key auto_increment," +
-                    "car_id int not null," +
-                    "mileage int not null," +
-                    "update_date date not null," +
-                    "foreign key(car_id) references cars(id) on delete cascade" +
-                    ")");
             PreparedStatement check = connection.prepareStatement(
                     "select count(*) from users");
             ResultSet resultSet = check.executeQuery();
@@ -93,11 +85,11 @@ public class StartScene0Controller {
                 statement.execute("insert into users(first_name, last_name, email, password, role) " +
                         "values ('Gio', 'Modebuna', 'giorguna@gmail.com', 'password2', 'user')");
                 statement.execute("insert into users(first_name, last_name, email, password, role) " +
-                        "values ('Nia', 'Niashvili', 'nia2k10nia@gmail.com', 'Nia2010', 'user')");
+                        "values ('Nia', 'Niashvili', 'nia2k10nia@gmail.com', 'Niako2010', 'user')");
                 statement.execute("insert into users(first_name, last_name, email, password, role) " +
                         "values ('Luka', 'Japaridze', 'luka.japaridze@gmail.com', 'luka12348', 'user')");
                 statement.execute("insert into users(first_name, last_name, email, password, role) " +
-                        "values ('Ana', 'Ananishvili', 'ana1ananishvili@gmail.com', 'ana2025', 'user')");
+                        "values ('Ana', 'Ananishvili', 'ana1ananishvili@gmail.com', 'anan2025', 'user')");
                 statement.execute("insert into users(first_name, last_name, email, password, role) " +
                         "values ('Saba', 'Sabaia', 'sabagamer1@gmail.com', 'saba9876', 'user')");
                 statement.execute("insert into users(first_name, last_name, email, password, role) " +

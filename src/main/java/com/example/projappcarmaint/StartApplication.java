@@ -12,6 +12,7 @@ public class StartApplication extends Application {
         FXMLLoader fxmlLoader = new FXMLLoader(StartApplication.class.getResource("Start/StartScene0.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         stage.setTitle("CarApp");
+        stage.setResizable(false);
         stage.setScene(scene);
         stage.show();
     }
